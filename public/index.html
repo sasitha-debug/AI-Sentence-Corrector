@@ -1,0 +1,150 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Improve your writing with AI-powered grammar and sentence correction.">
+    <title>SentenceAI - AI Sentence Corrector</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- Navigation -->
+    <header class="navbar">
+        <div class="logo">
+            <span class="logo-icon">✦</span>
+            SentenceAI
+        </div>
+
+        <nav>
+            <a href="#home">Home</a>
+            <a href="#about">About</a>
+        </nav>
+
+        <a href="#corrector" class="nav-button">Try Now</a>
+    </header>
+
+    <!-- Main Section -->
+    <main id="home">
+
+        <section class="hero">
+            <span class="tag">✦ AI-POWERED WRITING ASSISTANT</span>
+
+            <h1>
+                Write Better.<br>
+                <span>Communicate Smarter.</span>
+            </h1>
+
+            <p>
+                Transform your sentences into clear, grammatically
+                correct and meaningful writing with AI assistance.
+            </p>
+
+            <a href="#corrector" class="hero-button">
+                Start Correcting →
+            </a>
+        </section>
+
+        <!-- Sentence Corrector -->
+        <section class="corrector-section" id="corrector">
+
+            <div class="section-heading">
+                <h2>AI Sentence Corrector</h2>
+                <p>Enter your sentence and let AI improve your writing.</p>
+            </div>
+
+            <div class="corrector-card">
+
+                <!-- Original Sentence -->
+                <div class="input-area">
+                    <label for="inputText">Your Original Sentence</label>
+
+                    <textarea
+                        id="inputText"
+                        placeholder="Type or paste your sentence here..."
+                        maxlength="3000"
+                    ></textarea>
+
+                    <div class="input-footer">
+                        <span id="charCount">0 / 3000</span>
+
+                        <button id="clearBtn" type="button">
+                            Clear
+                        </button>
+                    </div>
+                </div>
+
+                <!-- Correction Button -->
+                <button id="correctBtn" type="button">
+                    <span id="buttonText">✦ Correct My Sentence</span>
+                    <span id="loader" class="loader hidden"></span>
+                </button>
+
+                <p id="errorMessage" class="error-message" role="alert"></p>
+
+                <!-- Corrected Sentence -->
+                <div class="result-area" id="resultArea">
+
+                    <div class="result-header">
+                        <label>Corrected Sentence</label>
+
+                        <span class="success-label">
+                            ✓ AI Improved
+                        </span>
+                    </div>
+
+                    <div id="correctedText" class="corrected-text">
+                        Your corrected sentence will appear here.
+                    </div>
+
+                    <div class="result-footer">
+                        <button id="copyBtn" type="button">
+                            Copy Result
+                        </button>
+                    </div>
+
+                </div>
+
+            </div>
+        </section>
+
+        <!-- About Section -->
+        <section class="about-section" id="about">
+            <h2>Why SentenceAI?</h2>
+
+            <div class="features">
+
+                <div class="feature-card">
+                    <span>✍️</span>
+                    <h3>Grammar Correction</h3>
+                    <p>Fix grammatical mistakes and spelling errors.</p>
+                </div>
+
+                <div class="feature-card">
+                    <span>⚡</span>
+                    <h3>Instant Results</h3>
+                    <p>Get improved sentences in just a few seconds.</p>
+                </div>
+
+                <div class="feature-card">
+                    <span>🎯</span>
+                    <h3>Clear Writing</h3>
+                    <p>Make your sentences easier to understand.</p>
+                </div>
+
+            </div>
+        </section>
+
+    </main>
+
+    <!-- Footer -->
+    <footer>
+        <p>© 2026 SentenceAI. Built with AI assistance.</p>
+    </footer>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
