@@ -6,7 +6,7 @@ An AI-powered web application that corrects grammar, spelling and punctuation mi
 
 > ⚠️ Hosted on Render's free tier. The first load may take 30–60 seconds while the server wakes up.
 
-![SentenceAI Screenshot](screenshot.png)
+<img width="1332" height="634" alt="Screenshot 2026-12-11 181448" src="https://github.com/user-attachments/assets/23774b05-09c7-4794-bd01-9e265d4b6247" />
 
 ---
 
